@@ -453,3 +453,941 @@
 2026-11-12 04:05:43 INFO [帳號2] 開了 LV1 木紋寶箱 x9，獲得 423 鑽石
 2026-11-12 04:05:43 INFO [帳號2] 登入成功，目前鑽石 5,283
 2026-11-12 04:05:43 INFO ===== 結束 =====
+2026-11-12 12:30:02 INFO ===== 開始 =====
+2026-11-12 12:30:02 INFO 限抽套組: 老闆發瘋蒐藏系列085 (id 2648) 3000 鑽/抽，每人限 1 抽，剩 230/300
+2026-11-12 12:30:02 INFO 限抽套組: 特別活動蒐藏系列077 (id 2647) 10 鑽/抽，每人限 100 抽，剩 23232/30000
+2026-11-12 12:30:03 INFO [帳號1] 登入成功，目前鑽石 7,403
+2026-11-12 12:30:03 INFO [帳號1] --- 老闆發瘋蒐藏系列085 (id 2648)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-12 12:30:03 INFO [帳號1] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 4,403 鑽
+2026-11-12 12:30:03 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 392737, "orderNo": "LOT202611120430034243018342562", "lotterySetId": 2648, "lotterySetName": "老闆發瘋蒐藏系列085", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 4403}
+2026-11-12 12:30:03 INFO [帳號1] --- 特別活動蒐藏系列077 (id 2647)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-12 12:30:03 INFO [帳號1] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,303 鑽
+2026-11-12 12:30:03 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 392738, "orderNo": "LOT202611120430037602954894361", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4303}
+2026-11-12 12:30:04 INFO [帳號1] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,203 鑽
+2026-11-12 12:30:04 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 392739, "orderNo": "LOT202611120430041386717333786", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4203}
+2026-11-12 12:30:04 INFO [帳號1] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,103 鑽
+2026-11-12 12:30:04 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 392740, "orderNo": "LOT202611120430044761230503159", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4103}
+2026-11-12 12:30:04 INFO [帳號1] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,003 鑽
+2026-11-12 12:30:04 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 392741, "orderNo": "LOT202611120430048938022634179", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4003}
+2026-11-12 12:30:05 INFO [帳號1] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,903 鑽
+2026-11-12 12:30:05 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 392742, "orderNo": "LOT202611120430053798472662174", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3903}
+2026-11-12 12:30:05 INFO [帳號1] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,803 鑽
+2026-11-12 12:30:05 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 392743, "orderNo": "LOT202611120430057796864717637", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3803}
+2026-11-12 12:30:06 INFO [帳號1] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,703 鑽
+2026-11-12 12:30:06 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 392744, "orderNo": "LOT202611120430061725412263559", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3703}
+2026-11-12 12:30:06 INFO [帳號1] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,603 鑽
+2026-11-12 12:30:06 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 392745, "orderNo": "LOT202611120430065403893113151", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3603}
+2026-11-12 12:30:06 INFO [帳號1] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,503 鑽
+2026-11-12 12:30:06 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 392746, "orderNo": "LOT202611120430069095494967832", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3503}
+2026-11-12 12:30:07 INFO [帳號1] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,403 鑽
+2026-11-12 12:30:07 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 392747, "orderNo": "LOT202611120430073641090700422", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3403}
+2026-11-12 12:30:10 INFO [帳號1] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x100
+2026-11-12 12:30:10 INFO [帳號1] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-12 12:30:10 INFO [帳號1] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-12 12:30:10 INFO [帳號1] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-12 12:30:10 INFO [帳號1] 成功兌換 1 個獎品，獲得 3,000 鑽石
+2026-11-12 12:30:10 INFO [帳號1] 開了 LV1 木紋寶箱 x13，獲得 779 鑽石
+2026-11-12 12:30:11 INFO [帳號1] 登入成功，目前鑽石 7,682
+2026-11-12 12:30:11 INFO [帳號1] 這個帳號完成
+2026-11-12 12:30:11 INFO [帳號2] 登入成功，目前鑽石 5,283
+2026-11-12 12:30:11 INFO [帳號2] --- 老闆發瘋蒐藏系列085 (id 2648)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-12 12:30:11 INFO [帳號2] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 2,283 鑽
+2026-11-12 12:30:11 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 392748, "orderNo": "LOT202611120430114270615053033", "lotterySetId": 2648, "lotterySetName": "老闆發瘋蒐藏系列085", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 2283}
+2026-11-12 12:30:11 INFO [帳號2] --- 特別活動蒐藏系列077 (id 2647)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-12 12:30:11 INFO [帳號2] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,183 鑽
+2026-11-12 12:30:11 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 392749, "orderNo": "LOT202611120430117719594606409", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2183}
+2026-11-12 12:30:12 INFO [帳號2] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,083 鑽
+2026-11-12 12:30:12 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 392751, "orderNo": "LOT202611120430121491969357090", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2083}
+2026-11-12 12:30:12 INFO [帳號2] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,983 鑽
+2026-11-12 12:30:12 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 392753, "orderNo": "LOT202611120430125250505903476", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1983}
+2026-11-12 12:30:12 INFO [帳號2] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,883 鑽
+2026-11-12 12:30:12 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 392754, "orderNo": "LOT202611120430129084284647001", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1883}
+2026-11-12 12:30:13 INFO [帳號2] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,783 鑽
+2026-11-12 12:30:13 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 392755, "orderNo": "LOT202611120430132981541493541", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1783}
+2026-11-12 12:30:13 INFO [帳號2] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,683 鑽
+2026-11-12 12:30:13 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 392756, "orderNo": "LOT202611120430136600444747096", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1683}
+2026-11-12 12:30:13 INFO [帳號2] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,583 鑽
+2026-11-12 12:30:13 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 392757, "orderNo": "LOT202611120430140318213106951", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1583}
+2026-11-12 12:30:14 INFO [帳號2] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,483 鑽
+2026-11-12 12:30:14 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 392758, "orderNo": "LOT202611120430144006431848541", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1483}
+2026-11-12 12:30:14 INFO [帳號2] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,383 鑽
+2026-11-12 12:30:14 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 392759, "orderNo": "LOT202611120430147726367696390", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1383}
+2026-11-12 12:30:15 INFO [帳號2] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,283 鑽
+2026-11-12 12:30:15 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 392760, "orderNo": "LOT202611120430151567318542798", "lotterySetId": 2647, "lotterySetName": "特別活動蒐藏系列077", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1283}
+2026-11-12 12:30:18 INFO [帳號2] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x100
+2026-11-12 12:30:18 INFO [帳號2] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-12 12:30:18 INFO [帳號2] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-12 12:30:18 INFO [帳號2] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-12 12:30:18 INFO [帳號2] 成功兌換 1 個獎品，獲得 3,000 鑽石
+2026-11-12 12:30:18 INFO [帳號2] 開了 LV1 木紋寶箱 x13，獲得 571 鑽石
+2026-11-12 12:30:18 INFO [帳號2] 登入成功，目前鑽石 5,354
+2026-11-12 12:30:18 INFO [帳號2] 這個帳號完成
+2026-11-12 12:30:18 INFO ===== 結束 =====
+2026-11-13 12:30:02 INFO ===== 開始 =====
+2026-11-13 12:30:02 INFO 限抽套組: 老闆發瘋蒐藏系列086 (id 2655) 3000 鑽/抽，每人限 1 抽，剩 222/300
+2026-11-13 12:30:02 INFO 限抽套組: 特別活動蒐藏系列078 (id 2654) 10 鑽/抽，每人限 100 抽，剩 22785/30000
+2026-11-13 12:30:02 INFO [帳號1] 登入成功，目前鑽石 7,504
+2026-11-13 12:30:02 INFO [帳號1] --- 老闆發瘋蒐藏系列086 (id 2655)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-13 12:30:03 INFO [帳號1] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 4,504 鑽
+2026-11-13 12:30:03 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 397062, "orderNo": "LOT202611130430031529029492763", "lotterySetId": 2655, "lotterySetName": "老闆發瘋蒐藏系列086", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 4504}
+2026-11-13 12:30:03 INFO [帳號1] --- 特別活動蒐藏系列078 (id 2654)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-13 12:30:03 INFO [帳號1] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,404 鑽
+2026-11-13 12:30:03 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 397063, "orderNo": "LOT202611130430034568499053255", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4404}
+2026-11-13 12:30:03 INFO [帳號1] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,304 鑽
+2026-11-13 12:30:03 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 397064, "orderNo": "LOT202611130430038017364205118", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4304}
+2026-11-13 12:30:04 INFO [帳號1] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,204 鑽
+2026-11-13 12:30:04 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 397065, "orderNo": "LOT202611130430041342479352711", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4204}
+2026-11-13 12:30:04 INFO [帳號1] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,104 鑽
+2026-11-13 12:30:04 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 397066, "orderNo": "LOT202611130430044989721302694", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4104}
+2026-11-13 12:30:04 INFO [帳號1] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,004 鑽
+2026-11-13 12:30:04 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 397067, "orderNo": "LOT202611130430048370022644778", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4004}
+2026-11-13 12:30:05 INFO [帳號1] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,904 鑽
+2026-11-13 12:30:05 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 397068, "orderNo": "LOT202611130430051629070620059", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3904}
+2026-11-13 12:30:05 INFO [帳號1] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,804 鑽
+2026-11-13 12:30:05 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 397069, "orderNo": "LOT202611130430055264288747035", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3804}
+2026-11-13 12:30:05 INFO [帳號1] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,704 鑽
+2026-11-13 12:30:05 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 397070, "orderNo": "LOT202611130430058907686097654", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3704}
+2026-11-13 12:30:06 INFO [帳號1] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,604 鑽
+2026-11-13 12:30:06 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 397071, "orderNo": "LOT202611130430062750055136282", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3604}
+2026-11-13 12:30:06 INFO [帳號1] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,504 鑽
+2026-11-13 12:30:06 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 397072, "orderNo": "LOT202611130430066305137588705", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3504}
+2026-11-13 12:30:09 INFO [帳號1] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x100
+2026-11-13 12:30:09 INFO [帳號1] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-13 12:30:09 INFO [帳號1] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-13 12:30:09 INFO [帳號1] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-13 12:30:10 INFO [帳號1] 成功兌換 1 個獎品，獲得 3,000 鑽石
+2026-11-13 12:30:10 INFO [帳號1] 開了 LV1 木紋寶箱 x13，獲得 669 鑽石
+2026-11-13 12:30:10 INFO [帳號1] 登入成功，目前鑽石 7,673
+2026-11-13 12:30:10 INFO [帳號1] 這個帳號完成
+2026-11-13 12:30:10 INFO [帳號2] 登入成功，目前鑽石 5,354
+2026-11-13 12:30:10 INFO [帳號2] --- 老闆發瘋蒐藏系列086 (id 2655)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-13 12:30:10 INFO [帳號2] 抽了 1 抽 (這輪累計 1，每人限 1)：A賞 金寶箱 (隨機5000鑽石以上商品) x1，剩 2,354 鑽
+2026-11-13 12:30:10 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 397074, "orderNo": "LOT202611130430106170501392289", "lotterySetId": 2655, "lotterySetName": "老闆發瘋蒐藏系列086", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 2354}
+2026-11-13 12:30:10 INFO [帳號2] --- 特別活動蒐藏系列078 (id 2654)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-13 12:30:11 INFO [帳號2] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,254 鑽
+2026-11-13 12:30:11 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 397075, "orderNo": "LOT202611130430109189340252012", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2254}
+2026-11-13 12:30:11 INFO [帳號2] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,154 鑽
+2026-11-13 12:30:11 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 397076, "orderNo": "LOT202611130430114177619878854", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2154}
+2026-11-13 12:30:11 INFO [帳號2] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,054 鑽
+2026-11-13 12:30:11 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 397077, "orderNo": "LOT202611130430118094631527891", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2054}
+2026-11-13 12:30:12 INFO [帳號2] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,954 鑽
+2026-11-13 12:30:12 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 397078, "orderNo": "LOT202611130430121619131266418", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1954}
+2026-11-13 12:30:12 INFO [帳號2] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,854 鑽
+2026-11-13 12:30:12 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 397079, "orderNo": "LOT202611130430124892161328202", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1854}
+2026-11-13 12:30:12 INFO [帳號2] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,754 鑽
+2026-11-13 12:30:12 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 397080, "orderNo": "LOT202611130430128238976973196", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1754}
+2026-11-13 12:30:13 INFO [帳號2] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,654 鑽
+2026-11-13 12:30:13 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 397081, "orderNo": "LOT202611130430132135774619703", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1654}
+2026-11-13 12:30:13 INFO [帳號2] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,554 鑽
+2026-11-13 12:30:13 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 397082, "orderNo": "LOT202611130430135341225562221", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1554}
+2026-11-13 12:30:13 INFO [帳號2] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,454 鑽
+2026-11-13 12:30:13 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 397083, "orderNo": "LOT202611130430138838453720135", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1454}
+2026-11-13 12:30:14 INFO [帳號2] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,354 鑽
+2026-11-13 12:30:14 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 397085, "orderNo": "LOT202611130430143275720151030", "lotterySetId": 2654, "lotterySetName": "特別活動蒐藏系列078", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1354}
+2026-11-13 12:30:17 INFO [帳號2] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x100
+2026-11-13 12:30:17 INFO [帳號2] 待換: A賞 金寶箱 (隨機5000鑽石以上商品) (5000 鑽) x1
+2026-11-13 12:30:17 INFO [帳號2] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-13 12:30:17 INFO [帳號2] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-13 12:30:17 INFO [帳號2] 成功兌換 1 個獎品，獲得 5,000 鑽石
+2026-11-13 12:30:17 INFO [帳號2] 開了 LV1 木紋寶箱 x13，獲得 750 鑽石
+2026-11-13 12:30:17 INFO [帳號2] 登入成功，目前鑽石 7,604
+2026-11-13 12:30:17 INFO [帳號2] 這個帳號完成
+2026-11-13 12:30:17 INFO ===== 結束 =====
+2026-11-14 12:30:02 INFO ===== 開始 =====
+2026-11-14 12:30:02 INFO 限抽套組: 老闆發瘋蒐藏系列087 (id 2658) 3000 鑽/抽，每人限 1 抽，剩 249/300
+2026-11-14 12:30:02 INFO 限抽套組: 特別活動蒐藏系列079 (id 2657) 10 鑽/抽，每人限 100 抽，剩 26158/30000
+2026-11-14 12:30:02 INFO [帳號1] 登入成功，目前鑽石 4,217
+2026-11-14 12:30:02 INFO [帳號1] --- 老闆發瘋蒐藏系列087 (id 2658)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-14 12:30:02 INFO [帳號1] 抽了 1 抽 (這輪累計 1，每人限 1)：A賞 金寶箱 (隨機5000鑽石以上商品) x1，剩 1,217 鑽
+2026-11-14 12:30:02 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 400974, "orderNo": "LOT202611140430029223833430473", "lotterySetId": 2658, "lotterySetName": "老闆發瘋蒐藏系列087", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 1217}
+2026-11-14 12:30:02 INFO [帳號1] --- 特別活動蒐藏系列079 (id 2657)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-14 12:30:03 INFO [帳號1] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,117 鑽
+2026-11-14 12:30:03 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 400975, "orderNo": "LOT202611140430032214083685870", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1117}
+2026-11-14 12:30:03 INFO [帳號1] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,017 鑽
+2026-11-14 12:30:03 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 400976, "orderNo": "LOT202611140430035800877244487", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1017}
+2026-11-14 12:30:03 INFO [帳號1] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 917 鑽
+2026-11-14 12:30:03 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 400977, "orderNo": "LOT202611140430039371079882851", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 917}
+2026-11-14 12:30:04 INFO [帳號1] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 817 鑽
+2026-11-14 12:30:04 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 400978, "orderNo": "LOT202611140430043372432131238", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 817}
+2026-11-14 12:30:04 INFO [帳號1] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 717 鑽
+2026-11-14 12:30:04 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 400979, "orderNo": "LOT202611140430049012867855892", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 717}
+2026-11-14 12:30:05 INFO [帳號1] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 617 鑽
+2026-11-14 12:30:05 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 400980, "orderNo": "LOT202611140430053694843081614", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 617}
+2026-11-14 12:30:05 INFO [帳號1] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 517 鑽
+2026-11-14 12:30:05 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 400981, "orderNo": "LOT202611140430058218928420988", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 517}
+2026-11-14 12:30:06 INFO [帳號1] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 417 鑽
+2026-11-14 12:30:06 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 400982, "orderNo": "LOT202611140430061368557374148", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 417}
+2026-11-14 12:30:06 INFO [帳號1] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 317 鑽
+2026-11-14 12:30:06 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 400983, "orderNo": "LOT202611140430065176550438756", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 317}
+2026-11-14 12:30:07 INFO [帳號1] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 217 鑽
+2026-11-14 12:30:07 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 400984, "orderNo": "LOT202611140430077199125850111", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 217}
+2026-11-14 12:30:10 INFO [帳號1] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x100
+2026-11-14 12:30:10 INFO [帳號1] 待換: A賞 金寶箱 (隨機5000鑽石以上商品) (5000 鑽) x1
+2026-11-14 12:30:11 INFO [帳號1] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-14 12:30:11 INFO [帳號1] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-14 12:30:11 INFO [帳號1] 成功兌換 1 個獎品，獲得 5,000 鑽石
+2026-11-14 12:30:11 INFO [帳號1] 開了 LV1 木紋寶箱 x13，獲得 633 鑽石
+2026-11-14 12:30:11 INFO [帳號1] 登入成功，目前鑽石 6,350
+2026-11-14 12:30:11 INFO [帳號1] 這個帳號完成
+2026-11-14 12:30:11 INFO [帳號2] 登入成功，目前鑽石 4,157
+2026-11-14 12:30:11 INFO [帳號2] --- 老闆發瘋蒐藏系列087 (id 2658)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-14 12:30:11 INFO [帳號2] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 1,157 鑽
+2026-11-14 12:30:11 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 400986, "orderNo": "LOT202611140430118278789178331", "lotterySetId": 2658, "lotterySetName": "老闆發瘋蒐藏系列087", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 1157}
+2026-11-14 12:30:11 INFO [帳號2] --- 特別活動蒐藏系列079 (id 2657)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-14 12:30:12 INFO [帳號2] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,057 鑽
+2026-11-14 12:30:12 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 400987, "orderNo": "LOT202611140430121731437344462", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1057}
+2026-11-14 12:30:12 INFO [帳號2] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 957 鑽
+2026-11-14 12:30:12 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 400988, "orderNo": "LOT202611140430125332019679839", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 957}
+2026-11-14 12:30:12 INFO [帳號2] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 857 鑽
+2026-11-14 12:30:12 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 400989, "orderNo": "LOT202611140430128747000938410", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 857}
+2026-11-14 12:30:13 INFO [帳號2] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 757 鑽
+2026-11-14 12:30:13 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 400990, "orderNo": "LOT202611140430132567643678065", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 757}
+2026-11-14 12:30:13 INFO [帳號2] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 657 鑽
+2026-11-14 12:30:13 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 400991, "orderNo": "LOT202611140430135987254037062", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 657}
+2026-11-14 12:30:14 INFO [帳號2] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 557 鑽
+2026-11-14 12:30:14 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 400992, "orderNo": "LOT202611140430141354562553638", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 557}
+2026-11-14 12:30:14 INFO [帳號2] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 457 鑽
+2026-11-14 12:30:14 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 400993, "orderNo": "LOT202611140430144786874110520", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 457}
+2026-11-14 12:30:14 INFO [帳號2] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 357 鑽
+2026-11-14 12:30:14 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 400994, "orderNo": "LOT202611140430148308079169179", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 357}
+2026-11-14 12:30:15 INFO [帳號2] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 257 鑽
+2026-11-14 12:30:15 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 400995, "orderNo": "LOT202611140430152297549205048", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 257}
+2026-11-14 12:30:15 INFO [帳號2] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 157 鑽
+2026-11-14 12:30:15 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 400996, "orderNo": "LOT202611140430155629904458905", "lotterySetId": 2657, "lotterySetName": "特別活動蒐藏系列079", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 157}
+2026-11-14 12:30:18 INFO [帳號2] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x100
+2026-11-14 12:30:18 INFO [帳號2] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-14 12:30:18 INFO [帳號2] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-14 12:30:18 INFO [帳號2] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-14 12:30:19 INFO [帳號2] 成功兌換 1 個獎品，獲得 3,000 鑽石
+2026-11-14 12:30:19 INFO [帳號2] 開了 LV1 木紋寶箱 x13，獲得 907 鑽石
+2026-11-14 12:30:19 INFO [帳號2] 登入成功，目前鑽石 4,564
+2026-11-14 12:30:19 INFO [帳號2] 這個帳號完成
+2026-11-14 12:30:19 INFO ===== 結束 =====
+2026-11-15 12:30:01 INFO ===== 開始 =====
+2026-11-15 12:30:02 INFO 限抽套組: 老闆發瘋蒐藏系列088 (id 2672) 3000 鑽/抽，每人限 1 抽，剩 258/300
+2026-11-15 12:30:02 INFO 限抽套組: 特別活動蒐藏系列080 (id 2671) 10 鑽/抽，每人限 100 抽，剩 26029/30000
+2026-11-15 12:30:02 INFO [帳號1] 登入成功，目前鑽石 6,350
+2026-11-15 12:30:02 INFO [帳號1] --- 老闆發瘋蒐藏系列088 (id 2672)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-15 12:30:03 INFO [帳號1] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 3,350 鑽
+2026-11-15 12:30:03 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 405255, "orderNo": "LOT202611150430030852420141695", "lotterySetId": 2672, "lotterySetName": "老闆發瘋蒐藏系列088", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 3350}
+2026-11-15 12:30:03 INFO [帳號1] --- 特別活動蒐藏系列080 (id 2671)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-15 12:30:03 INFO [帳號1] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,250 鑽
+2026-11-15 12:30:03 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 405256, "orderNo": "LOT202611150430034055960107778", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3250}
+2026-11-15 12:30:03 INFO [帳號1] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,150 鑽
+2026-11-15 12:30:03 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 405257, "orderNo": "LOT202611150430037522669457361", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3150}
+2026-11-15 12:30:04 INFO [帳號1] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,050 鑽
+2026-11-15 12:30:04 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 405258, "orderNo": "LOT202611150430041689243193289", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3050}
+2026-11-15 12:30:04 INFO [帳號1] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,950 鑽
+2026-11-15 12:30:04 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 405259, "orderNo": "LOT202611150430047310214237162", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2950}
+2026-11-15 12:30:05 INFO [帳號1] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,850 鑽
+2026-11-15 12:30:05 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 405260, "orderNo": "LOT202611150430052108275158567", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2850}
+2026-11-15 12:30:05 INFO [帳號1] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,750 鑽
+2026-11-15 12:30:05 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 405261, "orderNo": "LOT202611150430055896480501778", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2750}
+2026-11-15 12:30:06 INFO [帳號1] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,650 鑽
+2026-11-15 12:30:06 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 405262, "orderNo": "LOT202611150430059754460564511", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2650}
+2026-11-15 12:30:06 INFO [帳號1] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,550 鑽
+2026-11-15 12:30:06 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 405263, "orderNo": "LOT202611150430063988721309617", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2550}
+2026-11-15 12:30:06 INFO [帳號1] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,450 鑽
+2026-11-15 12:30:06 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 405264, "orderNo": "LOT202611150430068238322759763", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2450}
+2026-11-15 12:30:07 INFO [帳號1] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,350 鑽
+2026-11-15 12:30:07 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 405265, "orderNo": "LOT202611150430072510945598429", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2350}
+2026-11-15 12:30:10 INFO [帳號1] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x100
+2026-11-15 12:30:10 INFO [帳號1] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-15 12:30:10 INFO [帳號1] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-15 12:30:10 INFO [帳號1] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-15 12:30:10 INFO [帳號1] 成功兌換 1 個獎品，獲得 3,000 鑽石
+2026-11-15 12:30:10 INFO [帳號1] 開了 LV1 木紋寶箱 x13，獲得 480 鑽石
+2026-11-15 12:30:11 INFO [帳號1] 登入成功，目前鑽石 6,330
+2026-11-15 12:30:11 INFO [帳號1] 這個帳號完成
+2026-11-15 12:30:11 INFO [帳號2] 登入成功，目前鑽石 4,564
+2026-11-15 12:30:11 INFO [帳號2] --- 老闆發瘋蒐藏系列088 (id 2672)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-15 12:30:11 INFO [帳號2] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 1,564 鑽
+2026-11-15 12:30:11 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 405266, "orderNo": "LOT202611150430114383809427600", "lotterySetId": 2672, "lotterySetName": "老闆發瘋蒐藏系列088", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 1564}
+2026-11-15 12:30:11 INFO [帳號2] --- 特別活動蒐藏系列080 (id 2671)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-15 12:30:11 INFO [帳號2] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,464 鑽
+2026-11-15 12:30:11 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 405267, "orderNo": "LOT202611150430118094936376195", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1464}
+2026-11-15 12:30:12 INFO [帳號2] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,364 鑽
+2026-11-15 12:30:12 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 405268, "orderNo": "LOT202611150430122898668202677", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1364}
+2026-11-15 12:30:12 INFO [帳號2] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,264 鑽
+2026-11-15 12:30:12 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 405269, "orderNo": "LOT202611150430126897296350154", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1264}
+2026-11-15 12:30:13 INFO [帳號2] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,164 鑽
+2026-11-15 12:30:13 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 405270, "orderNo": "LOT202611150430130752074197162", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1164}
+2026-11-15 12:30:13 INFO [帳號2] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,064 鑽
+2026-11-15 12:30:13 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 405271, "orderNo": "LOT202611150430134752388647975", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1064}
+2026-11-15 12:30:13 INFO [帳號2] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 964 鑽
+2026-11-15 12:30:13 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 405272, "orderNo": "LOT202611150430138474245798834", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 964}
+2026-11-15 12:30:14 INFO [帳號2] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 864 鑽
+2026-11-15 12:30:14 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 405273, "orderNo": "LOT202611150430142613488944914", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 864}
+2026-11-15 12:30:14 INFO [帳號2] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 764 鑽
+2026-11-15 12:30:14 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 405274, "orderNo": "LOT202611150430146472357383004", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 764}
+2026-11-15 12:30:15 INFO [帳號2] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 664 鑽
+2026-11-15 12:30:15 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 405275, "orderNo": "LOT202611150430150369612739917", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 664}
+2026-11-15 12:30:15 INFO [帳號2] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 564 鑽
+2026-11-15 12:30:15 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 405276, "orderNo": "LOT202611150430154253068580892", "lotterySetId": 2671, "lotterySetName": "特別活動蒐藏系列080", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 564}
+2026-11-15 12:30:18 INFO [帳號2] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x100
+2026-11-15 12:30:18 INFO [帳號2] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-15 12:30:18 INFO [帳號2] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-15 12:30:18 INFO [帳號2] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-15 12:30:18 INFO [帳號2] 成功兌換 1 個獎品，獲得 3,000 鑽石
+2026-11-15 12:30:19 INFO [帳號2] 開了 LV1 木紋寶箱 x13，獲得 445 鑽石
+2026-11-15 12:30:19 INFO [帳號2] 登入成功，目前鑽石 4,509
+2026-11-15 12:30:19 INFO [帳號2] 這個帳號完成
+2026-11-15 12:30:19 INFO ===== 結束 =====
+2026-11-16 12:30:03 INFO ===== 開始 =====
+2026-11-16 12:30:03 INFO 限抽套組: 老闆發瘋蒐藏系列089 (id 2676) 3000 鑽/抽，每人限 1 抽，剩 224/300
+2026-11-16 12:30:03 INFO 限抽套組: 特別活動蒐藏系列081 (id 2675) 10 鑽/抽，每人限 100 抽，剩 24000/30000
+2026-11-16 12:30:04 INFO [帳號1] 登入成功，目前鑽石 4,704
+2026-11-16 12:30:04 INFO [帳號1] --- 老闆發瘋蒐藏系列089 (id 2676)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-16 12:30:04 INFO [帳號1] 這套額度已用完 (限 1 抽，剩 0 抽)
+2026-11-16 12:30:04 INFO [帳號1] --- 特別活動蒐藏系列081 (id 2675)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-16 12:30:04 INFO [帳號1] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,604 鑽
+2026-11-16 12:30:04 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 409548, "orderNo": "LOT202611160430050946993298609", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4604}
+2026-11-16 12:30:05 INFO [帳號1] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,504 鑽
+2026-11-16 12:30:05 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 409549, "orderNo": "LOT202611160430054762619653903", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4504}
+2026-11-16 12:30:05 INFO [帳號1] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,404 鑽
+2026-11-16 12:30:05 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 409550, "orderNo": "LOT202611160430059116675384790", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4404}
+2026-11-16 12:30:06 INFO [帳號1] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,304 鑽
+2026-11-16 12:30:06 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 409551, "orderNo": "LOT202611160430063034058249273", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4304}
+2026-11-16 12:30:06 INFO [帳號1] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,204 鑽
+2026-11-16 12:30:06 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 409552, "orderNo": "LOT202611160430067017543908866", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4204}
+2026-11-16 12:30:06 INFO [帳號1] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,104 鑽
+2026-11-16 12:30:06 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 409553, "orderNo": "LOT202611160430070700237658690", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4104}
+2026-11-16 12:30:07 INFO [帳號1] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,004 鑽
+2026-11-16 12:30:07 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 409554, "orderNo": "LOT202611160430074830329090750", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4004}
+2026-11-16 12:30:07 INFO [帳號1] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,904 鑽
+2026-11-16 12:30:07 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 409555, "orderNo": "LOT202611160430078623598740239", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3904}
+2026-11-16 12:30:08 INFO [帳號1] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,804 鑽
+2026-11-16 12:30:08 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 409556, "orderNo": "LOT202611160430082438226099166", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3804}
+2026-11-16 12:30:08 INFO [帳號1] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,704 鑽
+2026-11-16 12:30:08 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 409557, "orderNo": "LOT202611160430086426758439579", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3704}
+2026-11-16 12:30:11 INFO [帳號1] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x100
+2026-11-16 12:30:11 INFO [帳號1] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-16 12:30:11 INFO [帳號1] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-16 12:30:11 INFO [帳號1] 開了 LV1 木紋寶箱 x10，獲得 445 鑽石
+2026-11-16 12:30:12 INFO [帳號1] 登入成功，目前鑽石 4,649
+2026-11-16 12:30:12 INFO [帳號1] 這個帳號完成
+2026-11-16 12:30:12 INFO [帳號2] 登入成功，目前鑽石 4,509
+2026-11-16 12:30:12 INFO [帳號2] --- 老闆發瘋蒐藏系列089 (id 2676)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-16 12:30:12 INFO [帳號2] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 1,509 鑽
+2026-11-16 12:30:12 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 409558, "orderNo": "LOT202611160430126826167297615", "lotterySetId": 2676, "lotterySetName": "老闆發瘋蒐藏系列089", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 1509}
+2026-11-16 12:30:12 INFO [帳號2] --- 特別活動蒐藏系列081 (id 2675)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-16 12:30:12 INFO [帳號2] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,409 鑽
+2026-11-16 12:30:12 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 409559, "orderNo": "LOT202611160430130091084851794", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1409}
+2026-11-16 12:30:13 INFO [帳號2] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,309 鑽
+2026-11-16 12:30:13 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 409560, "orderNo": "LOT202611160430133803287700137", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1309}
+2026-11-16 12:30:13 INFO [帳號2] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,209 鑽
+2026-11-16 12:30:13 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 409561, "orderNo": "LOT202611160430137844022554075", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1209}
+2026-11-16 12:30:13 INFO [帳號2] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,109 鑽
+2026-11-16 12:30:13 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 409562, "orderNo": "LOT202611160430141747732903001", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1109}
+2026-11-16 12:30:14 INFO [帳號2] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,009 鑽
+2026-11-16 12:30:14 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 409563, "orderNo": "LOT202611160430145623144751193", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1009}
+2026-11-16 12:30:14 INFO [帳號2] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 909 鑽
+2026-11-16 12:30:14 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 409564, "orderNo": "LOT202611160430149331626901999", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 909}
+2026-11-16 12:30:15 INFO [帳號2] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 809 鑽
+2026-11-16 12:30:15 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 409565, "orderNo": "LOT202611160430153067079658554", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 809}
+2026-11-16 12:30:15 INFO [帳號2] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 709 鑽
+2026-11-16 12:30:15 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 409566, "orderNo": "LOT202611160430157245621392310", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 709}
+2026-11-16 12:30:15 INFO [帳號2] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 609 鑽
+2026-11-16 12:30:15 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 409567, "orderNo": "LOT202611160430161011760364984", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 609}
+2026-11-16 12:30:16 INFO [帳號2] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 509 鑽
+2026-11-16 12:30:16 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 409568, "orderNo": "LOT202611160430165138772396137", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 509}
+2026-11-16 12:30:19 INFO [帳號2] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x100
+2026-11-16 12:30:19 INFO [帳號2] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-16 12:30:19 INFO [帳號2] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-16 12:30:19 INFO [帳號2] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-16 12:30:19 INFO [帳號2] 成功兌換 1 個獎品，獲得 3,000 鑽石
+2026-11-16 12:30:19 INFO [帳號2] 開了 LV1 木紋寶箱 x13，獲得 601 鑽石
+2026-11-16 12:30:20 INFO [帳號2] 登入成功，目前鑽石 4,610
+2026-11-16 12:30:20 INFO [帳號2] 這個帳號完成
+2026-11-16 12:30:20 INFO ===== 結束 =====
+2026-11-16 12:40:27 INFO ===== 開始 =====
+2026-11-16 12:40:28 INFO 限抽套組: 老闆發瘋蒐藏系列089 (id 2676) 3000 鑽/抽，每人限 1 抽，剩 220/300，已抽完額度: 帳號1、帳號2
+2026-11-16 12:40:28 INFO 限抽套組: 特別活動蒐藏系列081 (id 2675) 10 鑽/抽，每人限 100 抽，剩 23360/30000，已抽完額度: 帳號1、帳號2
+2026-11-16 12:40:28 INFO 帳號: 帳號1、帳號2、帳號3
+2026-11-16 12:41:01 INFO ===== 開始 =====
+2026-11-16 12:41:02 INFO 限抽套組: 老闆發瘋蒐藏系列089 (id 2676) 3000 鑽/抽，每人限 1 抽，剩 220/300，已抽完額度: 帳號1、帳號2
+2026-11-16 12:41:02 INFO 限抽套組: 特別活動蒐藏系列081 (id 2675) 10 鑽/抽，每人限 100 抽，剩 23350/30000，已抽完額度: 帳號1、帳號2
+2026-11-16 12:41:02 INFO [帳號1] 登入成功，目前鑽石 4,669
+2026-11-16 12:41:05 INFO [帳號1] 沒有待換鑽石的獎品
+2026-11-16 12:41:05 INFO [帳號1] 沒有未開的寶箱
+2026-11-16 12:41:05 INFO [帳號1] 登入成功，目前鑽石 4,669
+2026-11-16 12:41:05 INFO [帳號1] 這個帳號完成
+2026-11-16 12:41:05 INFO [帳號2] 登入成功，目前鑽石 4,610
+2026-11-16 12:41:08 INFO [帳號2] 沒有待換鑽石的獎品
+2026-11-16 12:41:08 INFO [帳號2] 沒有未開的寶箱
+2026-11-16 12:41:08 INFO [帳號2] 登入成功，目前鑽石 4,610
+2026-11-16 12:41:08 INFO [帳號2] 這個帳號完成
+2026-11-16 12:41:09 INFO [帳號3] 登入成功，目前鑽石 3,695
+2026-11-16 12:41:09 INFO [帳號3] --- 老闆發瘋蒐藏系列089 (id 2676)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-16 12:41:09 INFO [帳號3] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 695 鑽
+2026-11-16 12:41:09 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 409618, "orderNo": "LOT202611160441094186097543348", "lotterySetId": 2676, "lotterySetName": "老闆發瘋蒐藏系列089", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 695}
+2026-11-16 12:41:09 INFO [帳號3] --- 特別活動蒐藏系列081 (id 2675)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-16 12:41:09 INFO [帳號3] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 595 鑽
+2026-11-16 12:41:09 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 409619, "orderNo": "LOT202611160441097791009091769", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 595}
+2026-11-16 12:41:10 INFO [帳號3] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 495 鑽
+2026-11-16 12:41:10 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 409620, "orderNo": "LOT202611160441102143852933636", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 495}
+2026-11-16 12:41:10 INFO [帳號3] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 395 鑽
+2026-11-16 12:41:10 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 409621, "orderNo": "LOT202611160441106318748586749", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 395}
+2026-11-16 12:41:10 INFO [帳號3] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 295 鑽
+2026-11-16 12:41:10 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 409622, "orderNo": "LOT202611160441111501400017136", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 295}
+2026-11-16 12:41:11 INFO [帳號3] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 195 鑽
+2026-11-16 12:41:11 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 409623, "orderNo": "LOT202611160441115133372160424", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 195}
+2026-11-16 12:41:11 INFO [帳號3] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 95 鑽
+2026-11-16 12:41:11 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 409624, "orderNo": "LOT202611160441119026953925268", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 95}
+2026-11-16 12:41:11 WARNING [帳號3] 鑽石不足 (剩 95，這次要 100)，這輪先停在 60 抽
+2026-11-16 12:41:14 INFO [帳號3] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x60
+2026-11-16 12:41:14 INFO [帳號3] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-16 12:41:15 INFO [帳號3] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-16 12:41:15 INFO [帳號3] 成功兌換 11 個獎品，獲得 3,050 鑽石
+2026-11-16 12:41:15 INFO [帳號3] 開了 LV1 木紋寶箱 x9，獲得 563 鑽石
+2026-11-16 12:41:15 INFO [帳號3] 登入成功，目前鑽石 3,958
+2026-11-16 12:41:15 INFO [帳號3] --- 特別活動蒐藏系列081 (id 2675)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-16 12:41:15 WARNING [帳號3] 這輪抽到 0 抽被擋: invalid params: 該套組目前被其他會員保護中，剩餘 0 秒
+2026-11-16 12:41:18 INFO [帳號3] 沒有待換鑽石的獎品
+2026-11-16 12:41:18 INFO [帳號3] 沒有未開的寶箱
+2026-11-16 12:41:18 INFO [帳號3] 登入成功，目前鑽石 3,958
+2026-11-16 12:41:18 INFO [帳號3] 還有 1 套沒抽滿，10 分鐘後再試
+2026-11-16 12:44:35 INFO ===== 開始 =====
+2026-11-16 12:44:36 INFO 限抽套組: 老闆發瘋蒐藏系列089 (id 2676) 3000 鑽/抽，每人限 1 抽，剩 216/300，已抽完額度: 帳號1、帳號2、帳號3
+2026-11-16 12:44:36 INFO 限抽套組: 特別活動蒐藏系列081 (id 2675) 10 鑽/抽，每人限 100 抽，剩 22950/30000，已抽完額度: 帳號1、帳號2
+2026-11-16 12:44:36 INFO [帳號1] 登入成功，目前鑽石 4,669
+2026-11-16 12:44:39 INFO [帳號1] 沒有待換鑽石的獎品
+2026-11-16 12:44:39 INFO [帳號1] 沒有未開的寶箱
+2026-11-16 12:44:39 INFO [帳號1] 登入成功，目前鑽石 4,669
+2026-11-16 12:44:39 INFO [帳號1] 這個帳號完成
+2026-11-16 12:44:40 INFO [帳號2] 登入成功，目前鑽石 4,610
+2026-11-16 12:44:43 INFO [帳號2] 沒有待換鑽石的獎品
+2026-11-16 12:44:43 INFO [帳號2] 沒有未開的寶箱
+2026-11-16 12:44:43 INFO [帳號2] 登入成功，目前鑽石 4,610
+2026-11-16 12:44:43 INFO [帳號2] 這個帳號完成
+2026-11-16 12:44:43 INFO [帳號3] 登入成功，目前鑽石 3,958
+2026-11-16 12:44:43 INFO [帳號3] --- 特別活動蒐藏系列081 (id 2675)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-16 12:44:44 INFO [帳號3] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,858 鑽
+2026-11-16 12:44:44 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 409663, "orderNo": "LOT202611160444441631650294655", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3858}
+2026-11-16 12:44:44 INFO [帳號3] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,758 鑽
+2026-11-16 12:44:44 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 409664, "orderNo": "LOT202611160444445251950848841", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3758}
+2026-11-16 12:44:44 INFO [帳號3] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,658 鑽
+2026-11-16 12:44:44 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 409665, "orderNo": "LOT202611160444449088528594402", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3658}
+2026-11-16 12:44:45 INFO [帳號3] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,558 鑽
+2026-11-16 12:44:45 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 409666, "orderNo": "LOT202611160444452929621266683", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3558}
+2026-11-16 12:44:45 INFO [帳號3] 這套額度已用完 (限 100 抽，剩 0 抽)
+2026-11-16 12:44:48 INFO [帳號3] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x40
+2026-11-16 12:44:48 INFO [帳號3] 成功兌換 40 個獎品，獲得 200 鑽石
+2026-11-16 12:44:48 INFO [帳號3] 開了 LV1 木紋寶箱 x4，獲得 226 鑽石
+2026-11-16 12:44:48 INFO [帳號3] 登入成功，目前鑽石 3,984
+2026-11-16 12:44:48 INFO [帳號3] 這個帳號完成
+2026-11-16 12:44:49 INFO [帳號4] 登入成功，目前鑽石 3,040
+2026-11-16 12:44:49 INFO [帳號4] --- 老闆發瘋蒐藏系列089 (id 2676)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-16 12:44:49 INFO [帳號4] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 40 鑽
+2026-11-16 12:44:49 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 409667, "orderNo": "LOT202611160444493634070705833", "lotterySetId": 2676, "lotterySetName": "老闆發瘋蒐藏系列089", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 40}
+2026-11-16 12:44:49 INFO [帳號4] --- 特別活動蒐藏系列081 (id 2675)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-16 12:44:49 WARNING [帳號4] 鑽石不足 (剩 40，這次要 100)，這輪先停在 0 抽
+2026-11-16 12:44:52 INFO [帳號4] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-16 12:44:52 INFO [帳號4] 成功兌換 1 個獎品，獲得 3,000 鑽石
+2026-11-16 12:44:52 INFO [帳號4] 開了 LV1 木紋寶箱 x3，獲得 103 鑽石
+2026-11-16 12:44:52 INFO [帳號4] 登入成功，目前鑽石 3,143
+2026-11-16 12:44:52 INFO [帳號4] --- 特別活動蒐藏系列081 (id 2675)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-16 12:44:53 INFO [帳號4] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,043 鑽
+2026-11-16 12:44:53 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 409670, "orderNo": "LOT202611160444533136187964040", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3043}
+2026-11-16 12:44:53 INFO [帳號4] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,943 鑽
+2026-11-16 12:44:53 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 409671, "orderNo": "LOT202611160444536825767717173", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2943}
+2026-11-16 12:44:53 INFO [帳號4] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,843 鑽
+2026-11-16 12:44:53 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 409672, "orderNo": "LOT202611160444540784820186184", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2843}
+2026-11-16 12:44:54 INFO [帳號4] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,743 鑽
+2026-11-16 12:44:54 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 409673, "orderNo": "LOT202611160444544615509029803", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2743}
+2026-11-16 12:44:54 INFO [帳號4] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,643 鑽
+2026-11-16 12:44:54 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 409674, "orderNo": "LOT202611160444548319398962816", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2643}
+2026-11-16 12:44:55 INFO [帳號4] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,543 鑽
+2026-11-16 12:44:55 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 409675, "orderNo": "LOT202611160444551964562922359", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2543}
+2026-11-16 12:44:55 INFO [帳號4] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,443 鑽
+2026-11-16 12:44:55 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 409676, "orderNo": "LOT202611160444555760101571270", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2443}
+2026-11-16 12:44:55 INFO [帳號4] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,343 鑽
+2026-11-16 12:44:55 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 409677, "orderNo": "LOT202611160444559718537624226", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2343}
+2026-11-16 12:44:56 INFO [帳號4] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,243 鑽
+2026-11-16 12:44:56 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 409678, "orderNo": "LOT202611160444563184381973183", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2243}
+2026-11-16 12:44:56 INFO [帳號4] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,143 鑽
+2026-11-16 12:44:56 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 409679, "orderNo": "LOT202611160444566648808933738", "lotterySetId": 2675, "lotterySetName": "特別活動蒐藏系列081", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2143}
+2026-11-16 12:44:59 INFO [帳號4] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x100
+2026-11-16 12:44:59 INFO [帳號4] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-16 12:44:59 INFO [帳號4] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-16 12:44:59 INFO [帳號4] 開了 LV1 木紋寶箱 x11，獲得 582 鑽石
+2026-11-16 12:45:00 INFO [帳號4] 登入成功，目前鑽石 3,225
+2026-11-16 12:45:00 INFO [帳號4] 這個帳號完成
+2026-11-16 12:45:00 INFO ===== 結束 =====
+2026-11-16 12:51:18 INFO [帳號3] --- 特別活動蒐藏系列081 (id 2675)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-16 12:51:19 INFO [帳號3] 被登出了 (unauthorized: 您的帳號已在其他裝置登入，請重新登入)，重新登入再試
+2026-11-16 12:51:19 INFO [帳號3] 登入成功，目前鑽石 3,984
+2026-11-16 12:51:19 INFO [帳號3] 這套額度已用完 (限 100 抽，剩 0 抽)
+2026-11-16 12:51:22 INFO [帳號3] 沒有待換鑽石的獎品
+2026-11-16 12:51:22 INFO [帳號3] 沒有未開的寶箱
+2026-11-16 12:51:22 INFO [帳號3] 登入成功，目前鑽石 3,984
+2026-11-16 12:51:22 INFO [帳號3] 這個帳號完成
+2026-11-16 12:51:22 INFO ===== 結束 =====
+2026-11-17 12:30:03 INFO ===== 開始 =====
+2026-11-17 12:30:03 INFO 限抽套組: 老闆發瘋蒐藏系列090 (id 2749) 3000 鑽/抽，每人限 1 抽，剩 234/300
+2026-11-17 12:30:03 INFO 限抽套組: 特別活動蒐藏系列082 (id 2748) 10 鑽/抽，每人限 100 抽，剩 24099/30000
+2026-11-17 12:30:04 INFO [帳號1] 登入成功，目前鑽石 4,669
+2026-11-17 12:30:04 INFO [帳號1] --- 老闆發瘋蒐藏系列090 (id 2749)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-17 12:30:04 INFO [帳號1] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 1,669 鑽
+2026-11-17 12:30:04 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 413344, "orderNo": "LOT202611170430042578644830123", "lotterySetId": 2749, "lotterySetName": "老闆發瘋蒐藏系列090", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 1669}
+2026-11-17 12:30:04 INFO [帳號1] --- 特別活動蒐藏系列082 (id 2748)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-17 12:30:04 INFO [帳號1] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,569 鑽
+2026-11-17 12:30:04 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 413345, "orderNo": "LOT202611170430045943626696051", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1569}
+2026-11-17 12:30:04 INFO [帳號1] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,469 鑽
+2026-11-17 12:30:04 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 413346, "orderNo": "LOT202611170430049612661643205", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1469}
+2026-11-17 12:30:05 INFO [帳號1] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,369 鑽
+2026-11-17 12:30:05 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 413347, "orderNo": "LOT202611170430053476177898506", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1369}
+2026-11-17 12:30:05 INFO [帳號1] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,269 鑽
+2026-11-17 12:30:05 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 413348, "orderNo": "LOT202611170430057710684467869", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1269}
+2026-11-17 12:30:06 INFO [帳號1] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,169 鑽
+2026-11-17 12:30:06 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 413349, "orderNo": "LOT202611170430061604951799372", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1169}
+2026-11-17 12:30:06 INFO [帳號1] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,069 鑽
+2026-11-17 12:30:06 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 413350, "orderNo": "LOT202611170430065393808447221", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1069}
+2026-11-17 12:30:06 INFO [帳號1] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 969 鑽
+2026-11-17 12:30:06 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 413351, "orderNo": "LOT202611170430068924383605877", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 969}
+2026-11-17 12:30:07 INFO [帳號1] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 869 鑽
+2026-11-17 12:30:07 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 413352, "orderNo": "LOT202611170430072535789251436", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 869}
+2026-11-17 12:30:07 INFO [帳號1] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 769 鑽
+2026-11-17 12:30:07 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 413353, "orderNo": "LOT202611170430076507195525577", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 769}
+2026-11-17 12:30:08 INFO [帳號1] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 669 鑽
+2026-11-17 12:30:08 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 413354, "orderNo": "LOT202611170430079980810560717", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 669}
+2026-11-17 12:30:11 INFO [帳號1] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x100
+2026-11-17 12:30:11 INFO [帳號1] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-17 12:30:11 INFO [帳號1] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-17 12:30:11 INFO [帳號1] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-17 12:30:11 INFO [帳號1] 成功兌換 1 個獎品，獲得 3,000 鑽石
+2026-11-17 12:30:11 INFO [帳號1] 開了 LV1 木紋寶箱 x13，獲得 368 鑽石
+2026-11-17 12:30:11 INFO [帳號1] 登入成功，目前鑽石 4,537
+2026-11-17 12:30:11 INFO [帳號1] 這個帳號完成
+2026-11-17 12:30:11 INFO [帳號2] 登入成功，目前鑽石 4,610
+2026-11-17 12:30:11 INFO [帳號2] --- 老闆發瘋蒐藏系列090 (id 2749)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-17 12:30:12 INFO [帳號2] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 1,610 鑽
+2026-11-17 12:30:12 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 413355, "orderNo": "LOT202611170430120699866654251", "lotterySetId": 2749, "lotterySetName": "老闆發瘋蒐藏系列090", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 1610}
+2026-11-17 12:30:12 INFO [帳號2] --- 特別活動蒐藏系列082 (id 2748)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-17 12:30:12 INFO [帳號2] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,510 鑽
+2026-11-17 12:30:12 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 413356, "orderNo": "LOT202611170430124354057007470", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1510}
+2026-11-17 12:30:12 INFO [帳號2] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,410 鑽
+2026-11-17 12:30:12 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 413357, "orderNo": "LOT202611170430127991248453134", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1410}
+2026-11-17 12:30:13 INFO [帳號2] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,310 鑽
+2026-11-17 12:30:13 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 413358, "orderNo": "LOT202611170430132119905207292", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1310}
+2026-11-17 12:30:13 INFO [帳號2] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,210 鑽
+2026-11-17 12:30:13 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 413359, "orderNo": "LOT202611170430136033813752475", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1210}
+2026-11-17 12:30:13 INFO [帳號2] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,110 鑽
+2026-11-17 12:30:13 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 413360, "orderNo": "LOT202611170430139489964117671", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1110}
+2026-11-17 12:30:14 INFO [帳號2] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,010 鑽
+2026-11-17 12:30:14 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 413361, "orderNo": "LOT202611170430143374890367266", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1010}
+2026-11-17 12:30:14 INFO [帳號2] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 910 鑽
+2026-11-17 12:30:14 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 413362, "orderNo": "LOT202611170430148085210724695", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 910}
+2026-11-17 12:30:15 INFO [帳號2] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 810 鑽
+2026-11-17 12:30:15 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 413363, "orderNo": "LOT202611170430151921765367872", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 810}
+2026-11-17 12:30:15 INFO [帳號2] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 710 鑽
+2026-11-17 12:30:15 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 413364, "orderNo": "LOT202611170430155749379413079", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 710}
+2026-11-17 12:30:15 INFO [帳號2] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 610 鑽
+2026-11-17 12:30:15 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 413365, "orderNo": "LOT202611170430159140836171600", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 610}
+2026-11-17 12:30:19 INFO [帳號2] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x100
+2026-11-17 12:30:19 INFO [帳號2] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-17 12:30:19 INFO [帳號2] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-17 12:30:19 INFO [帳號2] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-17 12:30:19 INFO [帳號2] 成功兌換 1 個獎品，獲得 3,000 鑽石
+2026-11-17 12:30:19 INFO [帳號2] 開了 LV1 木紋寶箱 x13，獲得 793 鑽石
+2026-11-17 12:30:19 INFO [帳號2] 登入成功，目前鑽石 4,903
+2026-11-17 12:30:19 INFO [帳號2] 這個帳號完成
+2026-11-17 12:30:19 INFO [帳號3] 登入成功，目前鑽石 3,984
+2026-11-17 12:30:19 INFO [帳號3] --- 老闆發瘋蒐藏系列090 (id 2749)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-17 12:30:20 INFO [帳號3] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 984 鑽
+2026-11-17 12:30:20 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 413368, "orderNo": "LOT202611170430200636219547677", "lotterySetId": 2749, "lotterySetName": "老闆發瘋蒐藏系列090", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 984}
+2026-11-17 12:30:20 INFO [帳號3] --- 特別活動蒐藏系列082 (id 2748)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-17 12:30:20 WARNING [帳號3] 這輪抽到 0 抽被擋: invalid params: 該套組目前被其他會員保護中，剩餘 0 秒
+2026-11-17 12:30:23 INFO [帳號3] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-17 12:30:23 INFO [帳號3] 成功兌換 1 個獎品，獲得 3,000 鑽石
+2026-11-17 12:30:23 INFO [帳號3] 開了 LV1 木紋寶箱 x2，獲得 112 鑽石
+2026-11-17 12:30:23 INFO [帳號3] 登入成功，目前鑽石 4,096
+2026-11-17 12:30:23 INFO [帳號3] 還有 1 套沒抽滿，10 分鐘後再試
+2026-11-17 12:40:23 INFO [帳號3] --- 特別活動蒐藏系列082 (id 2748)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-17 12:40:24 INFO [帳號3] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,996 鑽
+2026-11-17 12:40:24 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 413572, "orderNo": "LOT202611170440244056585927116", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3996}
+2026-11-17 12:40:24 INFO [帳號3] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,896 鑽
+2026-11-17 12:40:24 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 413573, "orderNo": "LOT202611170440248804698167538", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3896}
+2026-11-17 12:40:25 INFO [帳號3] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,796 鑽
+2026-11-17 12:40:25 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 413575, "orderNo": "LOT202611170440253766439716621", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3796}
+2026-11-17 12:40:25 INFO [帳號3] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,696 鑽
+2026-11-17 12:40:25 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 413576, "orderNo": "LOT202611170440259170260433078", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3696}
+2026-11-17 12:40:26 INFO [帳號3] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,596 鑽
+2026-11-17 12:40:26 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 413577, "orderNo": "LOT202611170440264239002070856", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3596}
+2026-11-17 12:40:26 INFO [帳號3] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,496 鑽
+2026-11-17 12:40:26 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 413578, "orderNo": "LOT202611170440268865614721977", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3496}
+2026-11-17 12:40:27 INFO [帳號3] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,396 鑽
+2026-11-17 12:40:27 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 413579, "orderNo": "LOT202611170440273808446953511", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3396}
+2026-11-17 12:40:27 INFO [帳號3] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,296 鑽
+2026-11-17 12:40:27 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 413580, "orderNo": "LOT202611170440278810734995457", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3296}
+2026-11-17 12:40:28 INFO [帳號3] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,196 鑽
+2026-11-17 12:40:28 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 413581, "orderNo": "LOT202611170440283665398830034", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3196}
+2026-11-17 12:40:28 INFO [帳號3] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,096 鑽
+2026-11-17 12:40:28 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 413582, "orderNo": "LOT202611170440288124462183063", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3096}
+2026-11-17 12:40:32 INFO [帳號3] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x100
+2026-11-17 12:40:32 INFO [帳號3] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-17 12:40:32 INFO [帳號3] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-17 12:40:32 INFO [帳號3] 開了 LV1 木紋寶箱 x11，獲得 600 鑽石
+2026-11-17 12:40:32 INFO [帳號3] 登入成功，目前鑽石 4,196
+2026-11-17 12:40:32 INFO [帳號3] 這個帳號完成
+2026-11-17 12:40:33 INFO [帳號4] 登入成功，目前鑽石 3,225
+2026-11-17 12:40:33 INFO [帳號4] --- 老闆發瘋蒐藏系列090 (id 2749)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-17 12:40:33 INFO [帳號4] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 225 鑽
+2026-11-17 12:40:33 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 413584, "orderNo": "LOT202611170440333950779005709", "lotterySetId": 2749, "lotterySetName": "老闆發瘋蒐藏系列090", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 225}
+2026-11-17 12:40:33 INFO [帳號4] --- 特別活動蒐藏系列082 (id 2748)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-17 12:40:33 INFO [帳號4] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x9、A賞 隨機未鑑定寶可夢卡牌 (AR) x1，剩 125 鑽
+2026-11-17 12:40:33 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 413586, "orderNo": "LOT202611170440337965101259912", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 125}
+2026-11-17 12:40:34 INFO [帳號4] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 25 鑽
+2026-11-17 12:40:34 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 413587, "orderNo": "LOT202611170440341805658616329", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 25}
+2026-11-17 12:40:34 WARNING [帳號4] 鑽石不足 (剩 25，這次要 100)，這輪先停在 20 抽
+2026-11-17 12:40:37 INFO [帳號4] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x19
+2026-11-17 12:40:37 INFO [帳號4] 待換: A賞 隨機未鑑定寶可夢卡牌 (AR) (1000 鑽) x1
+2026-11-17 12:40:37 INFO [帳號4] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-17 12:40:37 INFO [帳號4] 成功兌換 21 個獎品，獲得 4,095 鑽石
+2026-11-17 12:40:37 INFO [帳號4] 開了 LV1 木紋寶箱 x5，獲得 354 鑽石
+2026-11-17 12:40:37 INFO [帳號4] 登入成功，目前鑽石 4,474
+2026-11-17 12:40:37 INFO [帳號4] --- 特別活動蒐藏系列082 (id 2748)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-17 12:40:37 INFO [帳號4] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,374 鑽
+2026-11-17 12:40:37 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 413589, "orderNo": "LOT202611170440379991619934756", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4374}
+2026-11-17 12:40:38 INFO [帳號4] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,274 鑽
+2026-11-17 12:40:38 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 413590, "orderNo": "LOT202611170440383935004988626", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4274}
+2026-11-17 12:40:38 INFO [帳號4] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,174 鑽
+2026-11-17 12:40:38 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 413591, "orderNo": "LOT202611170440387980028239379", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4174}
+2026-11-17 12:40:39 INFO [帳號4] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,074 鑽
+2026-11-17 12:40:39 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 413593, "orderNo": "LOT202611170440391992296482131", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4074}
+2026-11-17 12:40:39 INFO [帳號4] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,974 鑽
+2026-11-17 12:40:39 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 413594, "orderNo": "LOT202611170440395801827035641", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3974}
+2026-11-17 12:40:39 INFO [帳號4] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,874 鑽
+2026-11-17 12:40:39 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 413595, "orderNo": "LOT202611170440399580331585556", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3874}
+2026-11-17 12:40:40 INFO [帳號4] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,774 鑽
+2026-11-17 12:40:40 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 413596, "orderNo": "LOT202611170440403222490245850", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3774}
+2026-11-17 12:40:40 INFO [帳號4] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,674 鑽
+2026-11-17 12:40:40 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 413597, "orderNo": "LOT202611170440407427532688910", "lotterySetId": 2748, "lotterySetName": "特別活動蒐藏系列082", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3674}
+2026-11-17 12:40:41 INFO [帳號4] 這套額度已用完 (限 100 抽，剩 0 抽)
+2026-11-17 12:40:44 INFO [帳號4] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x80
+2026-11-17 12:40:44 INFO [帳號4] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-17 12:40:44 INFO [帳號4] 成功兌換 30 個獎品，獲得 150 鑽石
+2026-11-17 12:40:44 INFO [帳號4] 開了 LV1 木紋寶箱 x8，獲得 472 鑽石
+2026-11-17 12:40:44 INFO [帳號4] 登入成功，目前鑽石 4,546
+2026-11-17 12:40:44 INFO [帳號4] 這個帳號完成
+2026-11-17 12:40:44 INFO ===== 結束 =====
+2026-11-18 12:30:03 INFO ===== 開始 =====
+2026-11-18 12:30:03 WARNING 查詢套組失敗: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-18 12:30:03 INFO 還沒找到開放中的限抽套組，120 秒後重試 (1/6)
+2026-11-18 12:32:14 WARNING 查詢套組失敗: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-18 12:32:14 INFO 還沒找到開放中的限抽套組，120 秒後重試 (2/6)
+2026-11-18 12:34:15 INFO 限抽套組: 老闆發瘋蒐藏系列091 (id 2753) 3000 鑽/抽，每人限 1 抽，剩 217/300
+2026-11-18 12:34:15 INFO 限抽套組: 特別活動蒐藏系列083 (id 2752) 10 鑽/抽，每人限 100 抽，剩 22682/30000
+2026-11-18 12:34:15 INFO [帳號1] 登入成功，目前鑽石 3,156
+2026-11-18 12:34:15 INFO [帳號1] --- 老闆發瘋蒐藏系列091 (id 2753)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-18 12:34:15 INFO [帳號1] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 156 鑽
+2026-11-18 12:34:15 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 417235, "orderNo": "LOT202611180434157091101787475", "lotterySetId": 2753, "lotterySetName": "老闆發瘋蒐藏系列091", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 156}
+2026-11-18 12:34:15 INFO [帳號1] --- 特別活動蒐藏系列083 (id 2752)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-18 12:34:16 INFO [帳號1] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 56 鑽
+2026-11-18 12:34:16 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 417236, "orderNo": "LOT202611180434160843879830936", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 56}
+2026-11-18 12:34:16 WARNING [帳號1] 鑽石不足 (剩 56，這次要 100)，這輪先停在 10 抽
+2026-11-18 12:34:19 INFO [帳號1] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x10
+2026-11-18 12:34:19 INFO [帳號1] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-18 12:34:19 INFO [帳號1] 成功兌換 11 個獎品，獲得 3,050 鑽石
+2026-11-18 12:34:19 INFO [帳號1] 開了 LV1 木紋寶箱 x4，獲得 256 鑽石
+2026-11-18 12:34:19 INFO [帳號1] 登入成功，目前鑽石 3,362
+2026-11-18 12:34:19 INFO [帳號1] --- 特別活動蒐藏系列083 (id 2752)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-18 12:34:19 INFO [帳號1] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,262 鑽
+2026-11-18 12:34:19 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 417238, "orderNo": "LOT202611180434199612744507265", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3262}
+2026-11-18 12:34:20 INFO [帳號1] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,162 鑽
+2026-11-18 12:34:20 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 417239, "orderNo": "LOT202611180434203640544947180", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3162}
+2026-11-18 12:34:20 INFO [帳號1] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,062 鑽
+2026-11-18 12:34:20 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 417240, "orderNo": "LOT202611180434207706692209456", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3062}
+2026-11-18 12:34:21 INFO [帳號1] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,962 鑽
+2026-11-18 12:34:21 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 417241, "orderNo": "LOT202611180434211633647143330", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2962}
+2026-11-18 12:34:21 INFO [帳號1] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,862 鑽
+2026-11-18 12:34:21 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 417242, "orderNo": "LOT202611180434215539688982022", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2862}
+2026-11-18 12:34:21 INFO [帳號1] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,762 鑽
+2026-11-18 12:34:21 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 417243, "orderNo": "LOT202611180434219313190035117", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2762}
+2026-11-18 12:34:22 INFO [帳號1] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,662 鑽
+2026-11-18 12:34:22 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 417244, "orderNo": "LOT202611180434223926897672850", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2662}
+2026-11-18 12:34:22 INFO [帳號1] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,562 鑽
+2026-11-18 12:34:22 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 417245, "orderNo": "LOT202611180434228335288421302", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2562}
+2026-11-18 12:34:23 INFO [帳號1] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,462 鑽
+2026-11-18 12:34:23 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 417246, "orderNo": "LOT202611180434232389967159318", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2462}
+2026-11-18 12:34:23 INFO [帳號1] 這套額度已用完 (限 100 抽，剩 0 抽)
+2026-11-18 12:34:26 INFO [帳號1] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x90
+2026-11-18 12:34:26 INFO [帳號1] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-18 12:34:26 INFO [帳號1] 成功兌換 40 個獎品，獲得 200 鑽石
+2026-11-18 12:34:27 INFO [帳號1] 開了 LV1 木紋寶箱 x9，獲得 527 鑽石
+2026-11-18 12:34:27 INFO [帳號1] 登入成功，目前鑽石 3,439
+2026-11-18 12:34:27 INFO [帳號1] 這個帳號完成
+2026-11-18 12:34:27 INFO [帳號2] 登入成功，目前鑽石 4,903
+2026-11-18 12:34:27 INFO [帳號2] --- 老闆發瘋蒐藏系列091 (id 2753)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-18 12:34:27 INFO [帳號2] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 1,903 鑽
+2026-11-18 12:34:27 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 417248, "orderNo": "LOT202611180434275902276658562", "lotterySetId": 2753, "lotterySetName": "老闆發瘋蒐藏系列091", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 1903}
+2026-11-18 12:34:27 INFO [帳號2] --- 特別活動蒐藏系列083 (id 2752)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-18 12:34:27 INFO [帳號2] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,803 鑽
+2026-11-18 12:34:27 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 417249, "orderNo": "LOT202611180434279385940205580", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1803}
+2026-11-18 12:34:28 INFO [帳號2] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,703 鑽
+2026-11-18 12:34:28 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 417250, "orderNo": "LOT202611180434283464538555735", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1703}
+2026-11-18 12:34:28 INFO [帳號2] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,603 鑽
+2026-11-18 12:34:28 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 417251, "orderNo": "LOT202611180434287653609391396", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1603}
+2026-11-18 12:34:29 INFO [帳號2] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,503 鑽
+2026-11-18 12:34:29 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 417252, "orderNo": "LOT202611180434291270801441230", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1503}
+2026-11-18 12:34:29 INFO [帳號2] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,403 鑽
+2026-11-18 12:34:29 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 417253, "orderNo": "LOT202611180434295070379791088", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1403}
+2026-11-18 12:34:29 INFO [帳號2] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,303 鑽
+2026-11-18 12:34:29 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 417254, "orderNo": "LOT202611180434299591203528337", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1303}
+2026-11-18 12:34:30 INFO [帳號2] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,203 鑽
+2026-11-18 12:34:30 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 417255, "orderNo": "LOT202611180434305264225957932", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1203}
+2026-11-18 12:34:30 INFO [帳號2] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,103 鑽
+2026-11-18 12:34:30 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 417256, "orderNo": "LOT202611180434309133172209935", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1103}
+2026-11-18 12:34:31 INFO [帳號2] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,003 鑽
+2026-11-18 12:34:31 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 417257, "orderNo": "LOT202611180434313753417246404", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1003}
+2026-11-18 12:34:31 INFO [帳號2] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 903 鑽
+2026-11-18 12:34:31 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 417258, "orderNo": "LOT202611180434318287732877875", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 903}
+2026-11-18 12:34:34 INFO [帳號2] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x100
+2026-11-18 12:34:34 INFO [帳號2] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-18 12:34:35 INFO [帳號2] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-18 12:34:35 INFO [帳號2] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-18 12:34:35 INFO [帳號2] 成功兌換 1 個獎品，獲得 3,000 鑽石
+2026-11-18 12:34:35 INFO [帳號2] 開了 LV1 木紋寶箱 x13，獲得 778 鑽石
+2026-11-18 12:34:35 INFO [帳號2] 登入成功，目前鑽石 5,181
+2026-11-18 12:34:35 INFO [帳號2] 這個帳號完成
+2026-11-18 12:34:35 INFO [帳號3] 登入成功，目前鑽石 4,196
+2026-11-18 12:34:35 INFO [帳號3] --- 老闆發瘋蒐藏系列091 (id 2753)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-18 12:34:36 INFO [帳號3] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 1,196 鑽
+2026-11-18 12:34:36 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 417260, "orderNo": "LOT202611180434361060859098631", "lotterySetId": 2753, "lotterySetName": "老闆發瘋蒐藏系列091", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 1196}
+2026-11-18 12:34:36 INFO [帳號3] --- 特別活動蒐藏系列083 (id 2752)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-18 12:34:36 INFO [帳號3] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,096 鑽
+2026-11-18 12:34:36 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 417261, "orderNo": "LOT202611180434365462938840126", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1096}
+2026-11-18 12:34:37 INFO [帳號3] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 996 鑽
+2026-11-18 12:34:37 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 417262, "orderNo": "LOT202611180434371302460459793", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 996}
+2026-11-18 12:34:37 INFO [帳號3] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 896 鑽
+2026-11-18 12:34:37 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 417263, "orderNo": "LOT202611180434375778946496319", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 896}
+2026-11-18 12:34:37 INFO [帳號3] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 796 鑽
+2026-11-18 12:34:37 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 417264, "orderNo": "LOT202611180434379962166531867", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 796}
+2026-11-18 12:34:38 INFO [帳號3] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 696 鑽
+2026-11-18 12:34:38 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 417265, "orderNo": "LOT202611180434384308494670695", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 696}
+2026-11-18 12:34:38 INFO [帳號3] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 596 鑽
+2026-11-18 12:34:38 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 417266, "orderNo": "LOT202611180434389097258204449", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 596}
+2026-11-18 12:34:39 INFO [帳號3] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 496 鑽
+2026-11-18 12:34:39 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 417267, "orderNo": "LOT202611180434394001755849204", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 496}
+2026-11-18 12:34:39 INFO [帳號3] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 396 鑽
+2026-11-18 12:34:39 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 417268, "orderNo": "LOT202611180434399611869167251", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 396}
+2026-11-18 12:34:40 INFO [帳號3] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 296 鑽
+2026-11-18 12:34:40 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 417269, "orderNo": "LOT202611180434404334494409215", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 296}
+2026-11-18 12:34:40 INFO [帳號3] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 196 鑽
+2026-11-18 12:34:40 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 417270, "orderNo": "LOT202611180434408944280530765", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 196}
+2026-11-18 12:34:44 INFO [帳號3] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x100
+2026-11-18 12:34:44 INFO [帳號3] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-18 12:34:44 INFO [帳號3] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-18 12:34:44 INFO [帳號3] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-18 12:34:44 INFO [帳號3] 成功兌換 1 個獎品，獲得 3,000 鑽石
+2026-11-18 12:34:44 INFO [帳號3] 開了 LV1 木紋寶箱 x13，獲得 531 鑽石
+2026-11-18 12:34:44 INFO [帳號3] 登入成功，目前鑽石 4,227
+2026-11-18 12:34:44 INFO [帳號3] 這個帳號完成
+2026-11-18 12:34:44 INFO [帳號4] 登入成功，目前鑽石 4,546
+2026-11-18 12:34:44 INFO [帳號4] --- 老闆發瘋蒐藏系列091 (id 2753)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-18 12:34:45 INFO [帳號4] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 1,546 鑽
+2026-11-18 12:34:45 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 417273, "orderNo": "LOT202611180434451540951950377", "lotterySetId": 2753, "lotterySetName": "老闆發瘋蒐藏系列091", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 1546}
+2026-11-18 12:34:45 INFO [帳號4] --- 特別活動蒐藏系列083 (id 2752)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-18 12:34:45 WARNING [帳號4] 這輪抽到 0 抽被擋: invalid params: 該套組目前被其他會員保護中，剩餘 0 秒
+2026-11-18 12:34:48 INFO [帳號4] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-18 12:34:48 INFO [帳號4] 成功兌換 1 個獎品，獲得 3,000 鑽石
+2026-11-18 12:34:48 INFO [帳號4] 開了 LV1 木紋寶箱 x2，獲得 47 鑽石
+2026-11-18 12:34:48 INFO [帳號4] 登入成功，目前鑽石 4,593
+2026-11-18 12:34:48 INFO [帳號4] 還有 1 套沒抽滿，10 分鐘後再試
+2026-11-18 12:44:48 INFO [帳號4] --- 特別活動蒐藏系列083 (id 2752)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-18 12:44:49 INFO [帳號4] 被登出了 (unauthorized: 您的帳號已在其他裝置登入，請重新登入)，重新登入再試
+2026-11-18 12:44:49 INFO [帳號4] 登入成功，目前鑽石 4,593
+2026-11-18 12:44:49 INFO [帳號4] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,493 鑽
+2026-11-18 12:44:49 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 417415, "orderNo": "LOT202611180444496442810251502", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4493}
+2026-11-18 12:44:49 INFO [帳號4] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,393 鑽
+2026-11-18 12:44:49 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 417416, "orderNo": "LOT202611180444500461865023734", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4393}
+2026-11-18 12:44:50 INFO [帳號4] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,293 鑽
+2026-11-18 12:44:50 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 417417, "orderNo": "LOT202611180444504248770152801", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4293}
+2026-11-18 12:44:50 INFO [帳號4] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,193 鑽
+2026-11-18 12:44:50 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 417418, "orderNo": "LOT202611180444507934612420755", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4193}
+2026-11-18 12:44:51 INFO [帳號4] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,093 鑽
+2026-11-18 12:44:51 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 417419, "orderNo": "LOT202611180444512006486359891", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4093}
+2026-11-18 12:44:51 INFO [帳號4] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,993 鑽
+2026-11-18 12:44:51 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 417420, "orderNo": "LOT202611180444516220210403871", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3993}
+2026-11-18 12:44:52 INFO [帳號4] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,893 鑽
+2026-11-18 12:44:52 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 417421, "orderNo": "LOT202611180444520625330345893", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3893}
+2026-11-18 12:44:52 INFO [帳號4] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,793 鑽
+2026-11-18 12:44:52 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 417422, "orderNo": "LOT202611180444524501768296795", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3793}
+2026-11-18 12:44:52 INFO [帳號4] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,693 鑽
+2026-11-18 12:44:52 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 417423, "orderNo": "LOT202611180444528059289540299", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3693}
+2026-11-18 12:44:53 INFO [帳號4] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x9、A賞 隨機未鑑定寶可夢卡牌 (AR) x1，剩 3,593 鑽
+2026-11-18 12:44:53 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 417424, "orderNo": "LOT202611180444531874565694019", "lotterySetId": 2752, "lotterySetName": "特別活動蒐藏系列083", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3593}
+2026-11-18 12:44:56 INFO [帳號4] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x99
+2026-11-18 12:44:56 INFO [帳號4] 待換: A賞 隨機未鑑定寶可夢卡牌 (AR) (1000 鑽) x1
+2026-11-18 12:44:56 INFO [帳號4] 成功兌換 50 個獎品，獲得 1,245 鑽石
+2026-11-18 12:44:56 INFO [帳號4] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-18 12:44:56 INFO [帳號4] 開了 LV1 木紋寶箱 x11，獲得 484 鑽石
+2026-11-18 12:44:56 INFO [帳號4] 登入成功，目前鑽石 5,572
+2026-11-18 12:44:56 INFO [帳號4] 這個帳號完成
+2026-11-18 12:44:56 INFO ===== 結束 =====
+2026-11-19 12:30:02 INFO ===== 開始 =====
+2026-11-19 12:30:03 INFO 限抽套組: 老闆發瘋蒐藏系列092 (id 2756) 3000 鑽/抽，每人限 1 抽，剩 244/300
+2026-11-19 12:30:03 INFO 限抽套組: 特別活動蒐藏系列084 (id 2755) 10 鑽/抽，每人限 100 抽，剩 24932/30000
+2026-11-19 12:30:03 INFO [帳號1] 登入成功，目前鑽石 3,245
+2026-11-19 12:30:03 INFO [帳號1] --- 老闆發瘋蒐藏系列092 (id 2756)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-19 12:30:04 INFO [帳號1] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 245 鑽
+2026-11-19 12:30:04 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 420898, "orderNo": "LOT202611190430040865064192609", "lotterySetId": 2756, "lotterySetName": "老闆發瘋蒐藏系列092", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 245}
+2026-11-19 12:30:04 INFO [帳號1] --- 特別活動蒐藏系列084 (id 2755)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-19 12:30:04 INFO [帳號1] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 145 鑽
+2026-11-19 12:30:04 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 420899, "orderNo": "LOT202611190430046637240316196", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 145}
+2026-11-19 12:30:05 INFO [帳號1] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 45 鑽
+2026-11-19 12:30:05 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 420900, "orderNo": "LOT202611190430051748351941991", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 45}
+2026-11-19 12:30:05 WARNING [帳號1] 鑽石不足 (剩 45，這次要 100)，這輪先停在 20 抽
+2026-11-19 12:30:08 INFO [帳號1] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x20
+2026-11-19 12:30:08 INFO [帳號1] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-19 12:30:08 INFO [帳號1] 成功兌換 21 個獎品，獲得 3,100 鑽石
+2026-11-19 12:30:08 INFO [帳號1] 開了 LV1 木紋寶箱 x5，獲得 243 鑽石
+2026-11-19 12:30:08 INFO [帳號1] 登入成功，目前鑽石 3,388
+2026-11-19 12:30:08 INFO [帳號1] --- 特別活動蒐藏系列084 (id 2755)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-19 12:30:09 INFO [帳號1] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,288 鑽
+2026-11-19 12:30:09 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 420902, "orderNo": "LOT202611190430090531651521066", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3288}
+2026-11-19 12:30:09 INFO [帳號1] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,188 鑽
+2026-11-19 12:30:09 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 420903, "orderNo": "LOT202611190430094354684087715", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3188}
+2026-11-19 12:30:09 INFO [帳號1] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,088 鑽
+2026-11-19 12:30:09 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 420904, "orderNo": "LOT202611190430098323219427497", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3088}
+2026-11-19 12:30:10 INFO [帳號1] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,988 鑽
+2026-11-19 12:30:10 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 420905, "orderNo": "LOT202611190430102885875063960", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2988}
+2026-11-19 12:30:10 INFO [帳號1] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,888 鑽
+2026-11-19 12:30:10 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 420906, "orderNo": "LOT202611190430106872354510522", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2888}
+2026-11-19 12:30:11 INFO [帳號1] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,788 鑽
+2026-11-19 12:30:11 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 420907, "orderNo": "LOT202611190430111128714150561", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2788}
+2026-11-19 12:30:11 INFO [帳號1] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,688 鑽
+2026-11-19 12:30:11 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 420908, "orderNo": "LOT202611190430115331070994576", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2688}
+2026-11-19 12:30:11 INFO [帳號1] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,588 鑽
+2026-11-19 12:30:11 INFO [帳號1]   其他回應欄位: {"status": "revealed", "orderId": 420909, "orderNo": "LOT202611190430119235276258109", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2588}
+2026-11-19 12:30:12 INFO [帳號1] 這套額度已用完 (限 100 抽，剩 0 抽)
+2026-11-19 12:30:15 INFO [帳號1] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x80
+2026-11-19 12:30:15 INFO [帳號1] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-19 12:30:15 INFO [帳號1] 成功兌換 30 個獎品，獲得 150 鑽石
+2026-11-19 12:30:15 INFO [帳號1] 開了 LV1 木紋寶箱 x8，獲得 503 鑽石
+2026-11-19 12:30:15 INFO [帳號1] 登入成功，目前鑽石 3,491
+2026-11-19 12:30:15 INFO [帳號1] 這個帳號完成
+2026-11-19 12:30:15 INFO [帳號2] 登入成功，目前鑽石 5,181
+2026-11-19 12:30:15 INFO [帳號2] --- 老闆發瘋蒐藏系列092 (id 2756)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-19 12:30:16 INFO [帳號2] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 2,181 鑽
+2026-11-19 12:30:16 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 420911, "orderNo": "LOT202611190430161536035497646", "lotterySetId": 2756, "lotterySetName": "老闆發瘋蒐藏系列092", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 2181}
+2026-11-19 12:30:16 INFO [帳號2] --- 特別活動蒐藏系列084 (id 2755)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-19 12:30:16 INFO [帳號2] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,081 鑽
+2026-11-19 12:30:16 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 420912, "orderNo": "LOT202611190430165308625137884", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2081}
+2026-11-19 12:30:16 INFO [帳號2] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x9、A賞 隨機未鑑定寶可夢卡牌 (AR) x1，剩 1,981 鑽
+2026-11-19 12:30:16 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 420913, "orderNo": "LOT202611190430169253675389883", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1981}
+2026-11-19 12:30:17 INFO [帳號2] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,881 鑽
+2026-11-19 12:30:17 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 420914, "orderNo": "LOT202611190430173379967723694", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1881}
+2026-11-19 12:30:17 INFO [帳號2] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,781 鑽
+2026-11-19 12:30:17 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 420915, "orderNo": "LOT202611190430177312307275537", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1781}
+2026-11-19 12:30:18 INFO [帳號2] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,681 鑽
+2026-11-19 12:30:18 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 420916, "orderNo": "LOT202611190430180892625025417", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1681}
+2026-11-19 12:30:18 INFO [帳號2] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,581 鑽
+2026-11-19 12:30:18 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 420917, "orderNo": "LOT202611190430184617753977557", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1581}
+2026-11-19 12:30:18 INFO [帳號2] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,481 鑽
+2026-11-19 12:30:18 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 420918, "orderNo": "LOT202611190430188580349526573", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1481}
+2026-11-19 12:30:19 INFO [帳號2] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,381 鑽
+2026-11-19 12:30:19 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 420919, "orderNo": "LOT202611190430192424518172925", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1381}
+2026-11-19 12:30:19 INFO [帳號2] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,281 鑽
+2026-11-19 12:30:19 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 420920, "orderNo": "LOT202611190430196589505414991", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1281}
+2026-11-19 12:30:19 INFO [帳號2] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,181 鑽
+2026-11-19 12:30:19 INFO [帳號2]   其他回應欄位: {"status": "revealed", "orderId": 420921, "orderNo": "LOT202611190430200282385768403", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1181}
+2026-11-19 12:30:23 INFO [帳號2] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x99
+2026-11-19 12:30:23 INFO [帳號2] 待換: A賞 隨機未鑑定寶可夢卡牌 (AR) (1000 鑽) x1
+2026-11-19 12:30:23 INFO [帳號2] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-19 12:30:23 INFO [帳號2] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-19 12:30:23 INFO [帳號2] 成功兌換 50 個獎品，獲得 1,245 鑽石
+2026-11-19 12:30:23 INFO [帳號2] 成功兌換 1 個獎品，獲得 3,000 鑽石
+2026-11-19 12:30:23 INFO [帳號2] 開了 LV1 木紋寶箱 x13，獲得 588 鑽石
+2026-11-19 12:30:23 INFO [帳號2] 登入成功，目前鑽石 6,264
+2026-11-19 12:30:23 INFO [帳號2] 這個帳號完成
+2026-11-19 12:30:23 INFO [帳號3] 登入成功，目前鑽石 4,227
+2026-11-19 12:30:23 INFO [帳號3] --- 老闆發瘋蒐藏系列092 (id 2756)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-19 12:30:24 INFO [帳號3] 抽了 1 抽 (這輪累計 1，每人限 1)：B賞 銀寶箱 (隨機3000鑽石以上商品) x1，剩 1,227 鑽
+2026-11-19 12:30:24 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 420923, "orderNo": "LOT202611190430242874232896968", "lotterySetId": 2756, "lotterySetName": "老闆發瘋蒐藏系列092", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 1227}
+2026-11-19 12:30:24 INFO [帳號3] --- 特別活動蒐藏系列084 (id 2755)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-19 12:30:24 WARNING [帳號3] 這輪抽到 0 抽被擋: invalid params: 該套組目前被其他會員保護中，剩餘 0 秒
+2026-11-19 12:30:27 INFO [帳號3] 待換: B賞 銀寶箱 (隨機3000鑽石以上商品) (3000 鑽) x1
+2026-11-19 12:30:27 INFO [帳號3] 成功兌換 1 個獎品，獲得 3,000 鑽石
+2026-11-19 12:30:27 INFO [帳號3] 開了 LV1 木紋寶箱 x2，獲得 74 鑽石
+2026-11-19 12:30:27 INFO [帳號3] 登入成功，目前鑽石 4,301
+2026-11-19 12:30:27 INFO [帳號3] 還有 1 套沒抽滿，10 分鐘後再試
+2026-11-19 12:40:27 INFO [帳號3] --- 特別活動蒐藏系列084 (id 2755)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-19 12:40:28 WARNING [帳號3] 這輪抽到 0 抽被擋: invalid params: 該套組目前被其他會員保護中，剩餘 0 秒
+2026-11-19 12:40:31 INFO [帳號3] 沒有待換鑽石的獎品
+2026-11-19 12:40:31 INFO [帳號3] 沒有未開的寶箱
+2026-11-19 12:40:31 INFO [帳號3] 登入成功，目前鑽石 4,301
+2026-11-19 12:40:31 INFO [帳號3] 還有 1 套沒抽滿，10 分鐘後再試
+2026-11-19 12:50:31 INFO [帳號3] --- 特別活動蒐藏系列084 (id 2755)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-19 12:50:32 WARNING [帳號3] 這輪抽到 0 抽被擋: invalid params: 系統繁忙，請稍後再試
+2026-11-19 12:50:35 INFO [帳號3] 沒有待換鑽石的獎品
+2026-11-19 12:50:35 INFO [帳號3] 沒有未開的寶箱
+2026-11-19 12:50:35 INFO [帳號3] 登入成功，目前鑽石 4,301
+2026-11-19 12:50:35 INFO [帳號3] 還有 1 套沒抽滿，10 分鐘後再試
+2026-11-19 13:00:35 INFO [帳號3] --- 特別活動蒐藏系列084 (id 2755)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-19 13:00:36 WARNING [帳號3] 這輪抽到 0 抽被擋: invalid params: 該套組目前被其他會員保護中，剩餘 0 秒
+2026-11-19 13:00:39 INFO [帳號3] 沒有待換鑽石的獎品
+2026-11-19 13:00:39 INFO [帳號3] 沒有未開的寶箱
+2026-11-19 13:00:39 INFO [帳號3] 登入成功，目前鑽石 4,301
+2026-11-19 13:00:39 INFO [帳號3] 還有 1 套沒抽滿，10 分鐘後再試
+2026-11-19 13:10:39 INFO [帳號3] --- 特別活動蒐藏系列084 (id 2755)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-19 13:10:39 INFO [帳號3] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,201 鑽
+2026-11-19 13:10:39 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 421244, "orderNo": "LOT202611190510398277649907818", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4201}
+2026-11-19 13:10:40 INFO [帳號3] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,101 鑽
+2026-11-19 13:10:40 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 421245, "orderNo": "LOT202611190510402078462037792", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4101}
+2026-11-19 13:10:40 INFO [帳號3] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 4,001 鑽
+2026-11-19 13:10:40 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 421246, "orderNo": "LOT202611190510406440041205798", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 4001}
+2026-11-19 13:10:41 INFO [帳號3] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,901 鑽
+2026-11-19 13:10:41 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 421247, "orderNo": "LOT202611190510415245255850479", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3901}
+2026-11-19 13:10:41 INFO [帳號3] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,801 鑽
+2026-11-19 13:10:41 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 421248, "orderNo": "LOT202611190510419064306508597", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3801}
+2026-11-19 13:10:42 INFO [帳號3] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,701 鑽
+2026-11-19 13:10:42 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 421249, "orderNo": "LOT202611190510424892275839140", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3701}
+2026-11-19 13:10:42 INFO [帳號3] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,601 鑽
+2026-11-19 13:10:42 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 421250, "orderNo": "LOT202611190510428904036851339", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3601}
+2026-11-19 13:10:43 INFO [帳號3] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,501 鑽
+2026-11-19 13:10:43 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 421251, "orderNo": "LOT202611190510432785280907819", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3501}
+2026-11-19 13:10:43 INFO [帳號3] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,401 鑽
+2026-11-19 13:10:43 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 421252, "orderNo": "LOT202611190510436440873456400", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3401}
+2026-11-19 13:10:44 INFO [帳號3] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 3,301 鑽
+2026-11-19 13:10:44 INFO [帳號3]   其他回應欄位: {"status": "revealed", "orderId": 421253, "orderNo": "LOT202611190510440442096393884", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 3301}
+2026-11-19 13:10:47 INFO [帳號3] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x100
+2026-11-19 13:10:47 INFO [帳號3] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-19 13:10:47 INFO [帳號3] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-19 13:10:47 INFO [帳號3] 開了 LV1 木紋寶箱 x11，獲得 513 鑽石
+2026-11-19 13:10:47 INFO [帳號3] 登入成功，目前鑽石 4,314
+2026-11-19 13:10:47 INFO [帳號3] 這個帳號完成
+2026-11-19 13:10:47 INFO [帳號4] 登入成功，目前鑽石 5,572
+2026-11-19 13:10:47 INFO [帳號4] --- 老闆發瘋蒐藏系列092 (id 2756)：3000 鑽/抽，每人限 1 抽，每次 1 抽
+2026-11-19 13:10:48 INFO [帳號4] 抽了 1 抽 (這輪累計 1，每人限 1)：A賞 金寶箱 (隨機5000鑽石以上商品) x1，剩 2,572 鑽
+2026-11-19 13:10:48 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 421255, "orderNo": "LOT202611190510482136865490965", "lotterySetId": 2756, "lotterySetName": "老闆發瘋蒐藏系列092", "totalAmount": 3000, "drawCount": 1, "extendTimeRightStatus": 0, "gamePointsAfter": 2572}
+2026-11-19 13:10:48 INFO [帳號4] --- 特別活動蒐藏系列084 (id 2755)：10 鑽/抽，每人限 100 抽，每次 10 抽
+2026-11-19 13:10:48 INFO [帳號4] 抽了 10 抽 (這輪累計 10，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,472 鑽
+2026-11-19 13:10:48 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 421256, "orderNo": "LOT202611190510486561231629791", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2472}
+2026-11-19 13:10:48 INFO [帳號4] 抽了 10 抽 (這輪累計 20，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,372 鑽
+2026-11-19 13:10:48 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 421257, "orderNo": "LOT202611190510490170718188296", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2372}
+2026-11-19 13:10:49 INFO [帳號4] 抽了 10 抽 (這輪累計 30，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,272 鑽
+2026-11-19 13:10:49 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 421258, "orderNo": "LOT202611190510494139559119897", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2272}
+2026-11-19 13:10:49 INFO [帳號4] 抽了 10 抽 (這輪累計 40，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,172 鑽
+2026-11-19 13:10:49 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 421259, "orderNo": "LOT202611190510498129209769842", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2172}
+2026-11-19 13:10:50 INFO [帳號4] 抽了 10 抽 (這輪累計 50，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 2,072 鑽
+2026-11-19 13:10:50 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 421260, "orderNo": "LOT202611190510502055679110121", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 2072}
+2026-11-19 13:10:50 INFO [帳號4] 抽了 10 抽 (這輪累計 60，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,972 鑽
+2026-11-19 13:10:50 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 421261, "orderNo": "LOT202611190510505779865566743", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1972}
+2026-11-19 13:10:51 INFO [帳號4] 抽了 10 抽 (這輪累計 70，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,872 鑽
+2026-11-19 13:10:51 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 421262, "orderNo": "LOT202611190510512640298255018", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1872}
+2026-11-19 13:10:51 INFO [帳號4] 抽了 10 抽 (這輪累計 80，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,772 鑽
+2026-11-19 13:10:51 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 421263, "orderNo": "LOT202611190510516890397797282", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1772}
+2026-11-19 13:10:52 INFO [帳號4] 抽了 10 抽 (這輪累計 90，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,672 鑽
+2026-11-19 13:10:52 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 421264, "orderNo": "LOT202611190510520604729345467", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1672}
+2026-11-19 13:10:52 INFO [帳號4] 抽了 10 抽 (這輪累計 100，每人限 100)：Z賞 隨機未鑑定寶可夢卡牌 (普卡) x10，剩 1,572 鑽
+2026-11-19 13:10:52 INFO [帳號4]   其他回應欄位: {"status": "revealed", "orderId": 421265, "orderNo": "LOT202611190510524662036677537", "lotterySetId": 2755, "lotterySetName": "特別活動蒐藏系列084", "totalAmount": 100, "drawCount": 10, "extendTimeRightStatus": 0, "gamePointsAfter": 1572}
+2026-11-19 13:10:55 INFO [帳號4] 待換: Z賞 隨機未鑑定寶可夢卡牌 (普卡) (5 鑽) x100
+2026-11-19 13:10:55 INFO [帳號4] 待換: A賞 金寶箱 (隨機5000鑽石以上商品) (5000 鑽) x1
+2026-11-19 13:10:55 INFO [帳號4] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-19 13:10:55 INFO [帳號4] 成功兌換 50 個獎品，獲得 250 鑽石
+2026-11-19 13:10:55 INFO [帳號4] 成功兌換 1 個獎品，獲得 5,000 鑽石
+2026-11-19 13:10:56 INFO [帳號4] 開了 LV1 木紋寶箱 x13，獲得 525 鑽石
+2026-11-19 13:10:56 INFO [帳號4] 登入成功，目前鑽石 7,597
+2026-11-19 13:10:56 INFO [帳號4] 這個帳號完成
+2026-11-19 13:10:56 INFO ===== 結束 =====
