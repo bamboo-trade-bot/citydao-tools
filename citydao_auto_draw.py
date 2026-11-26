@@ -5,7 +5,8 @@
 
 流程 (有多個帳號就一個一個來，前一個帳號抽完才換下一個):
     1. 找所有開放中、有「每人限 N 抽」的套組 (每天中午 12:00 換新)，
-       例如老闆發瘋蒐藏系列 (3000/抽 限 1 抽)、特別活動蒐藏系列 (10/抽 限 100 抽)
+       例如冒險者打卡 (1000/抽 限 1 抽)、法師加碼箱 (1000/抽 限 10 抽)；
+       SKIP_SETS 名單裡的不抽 (哥布林零錢罐)，要累積儲值到門檻才能抽的也跳過
     2. 登入 (每次執行都重新登入；跑到一半被登出也會自動登回去)
     3. 把每套的額度抽完：限 1 抽的抽 1 抽，多抽的每次 10 抽 (10 抽才有寶箱)
     4. 訂單紀錄裡這些套組「尚未選擇」的獎品全部換成鑽石
@@ -45,6 +46,7 @@ STATE = HERE / "citydao_auto_state.json"
 BATCH = 10                      # 多抽的套組每次抽 10 抽，才會送寶箱
 RETRY_WAIT = 600                # 沒抽滿時隔多久再試 (秒)
 BOX_NAMES = ("金寶箱", "銀寶箱", "銅寶箱")
+SKIP_SETS = ("哥布林零錢罐",)    # 套組名稱含這些字的不抽 (長期會虧)
 LIMIT_RE = re.compile(r"每人有抽獎數量\s*(\d+)\s*限制[，,]\s*您剩下\s*(\d+)\s*單")
 
 log = logging.getLogger("citydao")
@@ -195,6 +197,10 @@ def find_daily_sets(tries=6, wait=120):
             log.warning("查詢套組失敗: %s", e)
             sets = []
         if sets:
+            for s in sets:
+                if any(w in s["name"] for w in SKIP_SETS):
+                    log.info("不抽: %s (id %s)，在 SKIP_SETS 名單裡", s["name"], s["id"])
+            sets = [s for s in sets if not any(w in s["name"] for w in SKIP_SETS)]
             return sorted(sets, key=lambda s: s["clientPrice"], reverse=True)
         if attempt < tries - 1:
             log.info("還沒找到開放中的限抽套組，%d 秒後重試 (%d/%d)", wait, attempt + 1, tries)
@@ -241,6 +247,10 @@ def draw_set(client, s, state):
             m = LIMIT_RE.search(str(e))
             if m and int(m.group(2)) < batch:
                 log.info("這套額度已用完 (限 %s 抽，剩 %s 抽)", m.group(1), m.group(2))
+                remember(state, "drawn_sets", s["id"])
+                return "done"
+            if "門檻" in str(e):
+                log.info("這套要累積儲值到門檻才能抽，跳過: %s", e)
                 remember(state, "drawn_sets", s["id"])
                 return "done"
             if any(w in str(e) for w in ("上限", "限制", "已達")):

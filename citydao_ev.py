@@ -68,6 +68,13 @@ def optimal_stop(prizes, n_left, price, simulate=True):
     策略只看追蹤賞的剩餘狀態，所以算出的期望值是可實際達成的 (略保守的下界)。
     假設只有你在抽。ev <= 0 表示不值得開抽 (此時不做模擬)；沒有大賞則回傳 None。
     """
+    left = [p for p in prizes if p["remaining_qty"]]
+    if n_left > 0 and left and all(p["points"] >= price for p in left):
+        # 每一抽都不虧：直接抽到底 (大賞數量太多時 DP 追蹤不了，靠這裡處理)
+        total = sum(p["points"] * p["remaining_qty"] for p in left)
+        chase = " ".join(f"{p['rank']}({p['points']:,})x{p['remaining_qty']}" for p in left)
+        return {"ev": total - n_left * price, "win": 1.0, "avg_draws": float(n_left),
+                "p95_cost": n_left * price, "max_cost": n_left * price, "chase": chase}
     grand = sorted((p for p in prizes if p["is_grand_prize"] and p["remaining_qty"]),
                    key=lambda p: p["points"], reverse=True)
     tracked, states = [], 1
